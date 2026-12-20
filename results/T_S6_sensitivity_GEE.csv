@@ -1,0 +1,15 @@
+analysis,target,R2,n
+without B1 and B9,Tur,-6.307,
+without B1 and B9,SS,0.72,
+buffer 100 m (re-extraction control),Tur,0.881,112.0
+buffer 100 m (re-extraction control),SS,0.75,110.0
+buffer 100 m (re-extraction control),DO,0.714,112.0
+buffer 50 m,Tur,-8.881,111.0
+buffer 50 m,SS,0.667,109.0
+buffer 50 m,DO,0.713,111.0
+buffer 200 m,Tur,-3.113,112.0
+buffer 200 m,SS,0.417,110.0
+buffer 200 m,DO,0.742,112.0
+Dynamic World land cover,Tur,0.899,112.0
+Dynamic World land cover,SS,0.722,110.0
+Dynamic World land cover,DO,0.639,112.0

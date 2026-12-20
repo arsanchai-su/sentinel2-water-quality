@@ -1,0 +1,14 @@
+target,group,share_pct
+Tur,Meteorology & runoff,2.09
+Tur,Rainfall,0.22
+Tur,Sentinel-2 spectral,94.87
+Tur,Surrounding water,2.81
+SS,Sentinel-2 spectral,82.43
+SS,Surrounding water,4.3
+SS,Water-pixel / cloud QA,13.26
+DO,Land cover,44.17
+DO,Meteorology & runoff,11.93
+DO,Rainfall,8.7
+DO,Seasonality,16.35
+DO,Sentinel-2 spectral,16.52
+DO,Surrounding water,2.33

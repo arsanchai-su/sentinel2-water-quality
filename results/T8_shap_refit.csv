@@ -1,0 +1,31 @@
+target,rank,feature,group,mean_abs_shap,share_pct,top5_refit_pct
+Tur,1,B1_median,Sentinel-2 spectral,0.3261,13.7009,53.0
+Tur,2,B3_median,Sentinel-2 spectral,0.3188,13.397,66.0
+Tur,3,B8A_median,Sentinel-2 spectral,0.2831,11.8937,25.0
+Tur,4,NDTI_median,Sentinel-2 spectral,0.2609,10.9614,25.0
+Tur,5,B9_median,Sentinel-2 spectral,0.2008,8.4372,21.0
+Tur,6,B12_median,Sentinel-2 spectral,0.1927,8.0955,24.0
+Tur,7,B5_median,Sentinel-2 spectral,0.1791,7.5234,41.0
+Tur,8,NDWI_median,Sentinel-2 spectral,0.1301,5.4651,8.0
+Tur,9,B7_median,Sentinel-2 spectral,0.1237,5.1982,23.0
+Tur,10,B8_median,Sentinel-2 spectral,0.0847,3.558,41.0
+SS,1,B7_median,Sentinel-2 spectral,10.4151,8.1922,54.0
+SS,2,B8A_median,Sentinel-2 spectral,10.3386,8.132,13.0
+SS,3,B6_median,Sentinel-2 spectral,9.6993,7.6291,39.0
+SS,4,B12_median,Sentinel-2 spectral,6.5295,5.1359,4.0
+SS,5,NDTI_median,Sentinel-2 spectral,6.3208,4.9717,44.0
+SS,6,B4_B3_ratio,Sentinel-2 spectral,6.1626,4.8473,42.0
+SS,7,valid_water_pixel_count,Water-pixel / cloud QA,5.7482,4.5213,4.0
+SS,8,NDWI_median,Sentinel-2 spectral,5.4604,4.295,41.0
+SS,9,B11_median,Sentinel-2 spectral,5.1556,4.0552,16.0
+SS,10,B9_median,Sentinel-2 spectral,4.8883,3.845,23.0
+DO,1,day_of_year,Seasonality,0.2866,14.8526,95.0
+DO,2,wc_tree_frac_1000m,Land cover,0.1521,7.8797,50.0
+DO,3,wc_shrub_frac_5000m,Land cover,0.1287,6.6707,40.0
+DO,4,wc_bare_frac_500m,Land cover,0.1114,5.7739,19.0
+DO,5,wc_shrub_frac_1000m,Land cover,0.1096,5.6793,30.0
+DO,6,era5h_air_temp_prior_72h_C,Meteorology & runoff,0.103,5.3354,34.0
+DO,7,wc_grass_frac_1000m,Land cover,0.0929,4.8142,33.0
+DO,8,era5h_wind_max_prior_168h_m_s,Meteorology & runoff,0.0858,4.4444,21.0
+DO,9,wc_crop_frac_1000m,Land cover,0.074,3.8349,39.0
+DO,10,rain_gsmap_prior_720h_mm,Rainfall,0.0733,3.8001,17.0

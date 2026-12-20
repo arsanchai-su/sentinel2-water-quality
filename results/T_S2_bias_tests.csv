@@ -1,0 +1,8 @@
+test,stat,df,p,med_matched,med_other
+chi-square matched vs station,57.33,30.0,0.0019142809933155557,,
+chi-square matched vs year,15.06,6.0,0.01979500050862695,,
+chi-square matched vs season,22.61,2.0,1.2310113537696779e-05,,
+chi-square matched vs water body,21.36,8.0,0.006253288456595358,,
+KS Tur: matchups vs other records,0.126,,0.08478167712299994,12.3,17.0
+KS SS: matchups vs other records,0.049,,0.9644067375661058,14.5,14.0
+KS DO: matchups vs other records,0.091,,0.38141483435608786,6.35,6.5
